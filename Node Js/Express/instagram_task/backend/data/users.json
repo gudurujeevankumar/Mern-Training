@@ -1,0 +1,16 @@
+[
+  {
+    "id": "68adcb1b-804c-4a29-b8ec-85a78e12a692",
+    "username": "Jeevan",
+    "age": 23,
+    "gender": "male",
+    "email": "jeevan@gmail.com"
+  },
+  {
+    "id": "fdda41b2-2953-414e-b586-d2b3179feb1e",
+    "username": "Kumar",
+    "age": 23,
+    "gender": "male",
+    "email": "kumar@gmail.com"
+  }
+]
