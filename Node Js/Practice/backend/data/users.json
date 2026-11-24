@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fb7f375d-84c8-4544-aa7c-80ad78731ef9",
+    "name": "Jeevan",
+    "age": 23,
+    "gender": "male",
+    "email": "jeevan@gmail.com",
+    "password": "12345678",
+    "isLogin": false,
+    "dateOfCreation": "Tue Nov 24 2026 16:39:54 GMT+0530 (India Standard Time)"
+  },
+  {
+    "id": "a466ec65-08fc-43be-acdb-ae2d446bc4f1",
+    "name": "Krish",
+    "age": 21,
+    "gender": "male",
+    "email": "krish@gmail.com",
+    "password": "12345678",
+    "isLogin": false,
+    "dateOfCreation": "Tue Nov 24 2026 16:40:44 GMT+0530 (India Standard Time)"
+  }
+]
