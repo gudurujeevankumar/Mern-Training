@@ -1,0 +1,35 @@
+[
+  {
+    "id": "f220ed20-2657-4405-96d6-e85cb3de2354",
+    "title": "Ocean Breeze Memories (EDIT)",
+    "location": "Goa, India",
+    "image": "https://cdn.pixabay.com/photo/2019/05/10/15/48/goa-4193784_1280.jpg",
+    "caption": [
+      "#Goa",
+      "#Beach",
+      "#TimePass",
+      "#Exploring"
+    ],
+    "userID": "52b00fd0-64bc-45b7-870f-9e3627ea53f4",
+    "username": "Jeevan",
+    "user_profile": "https://i.pravatar.cc/150?img=12",
+    "likes": 42,
+    "createdAt": "2026-12-06T10:30:00.000Z",
+    "updatedAt": "2026-12-07T04:25:34.852Z"
+  },
+  {
+    "id": "4baa9182-ece7-4345-9a09-69efc963d1cb",
+    "title": "New post",
+    "location": "Bengaluru,Karnataka",
+    "image": "https://cdn.pixabay.com/photo/2026/11/02/16/34/shuppet-peacock-10554212_1280.jpg",
+    "caption": [
+      "#newpost"
+    ],
+    "userID": "52b00fd0-64bc-45b7-870f-9e3627ea53f4",
+    "username": "Jeevan",
+    "user_profile": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png",
+    "likes": 0,
+    "createdAt": "2026-12-07T05:13:16.024Z",
+    "updatedAt": "2026-12-07T05:13:56.976Z"
+  }
+]
