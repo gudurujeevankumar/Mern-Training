@@ -1,0 +1,8 @@
+.env
+atlas-credentials.env
+node_modules
+dist
+.vercel
+
+dist
+.vercel

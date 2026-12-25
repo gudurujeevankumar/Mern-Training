@@ -1,0 +1,59 @@
+
+import { DEFAULT_AVATAR, getStoredUser } from "../../utils/auth";
+
+const Stories = () => {
+  const user = getStoredUser();
+
+  const stories = [
+    { name: "Your Story", image: user?.profile_url || DEFAULT_AVATAR, own: true },
+    { name: "Rahul", image: "https://i.pravatar.cc/150?img=11" },
+    { name: "Priya", image: "https://i.pravatar.cc/150?img=47" },
+    { name: "Arjun", image: "https://i.pravatar.cc/150?img=13" },
+    { name: "Sneha", image: "https://i.pravatar.cc/150?img=44" },
+    { name: "Karan", image: "https://i.pravatar.cc/150?img=15" },
+    { name: "Ananya", image: "https://i.pravatar.cc/150?img=45" }
+  ];
+  return (
+    <div className="bg-slate-900 light:bg-white rounded-2xl border border-white/10 light:border-slate-100
+      p-5 mb-6 overflow-hidden">
+
+      <div className="flex items-center justify-between mb-5">
+        <h2 className="font-bold text-slate-100 light:text-slate-800">Stories</h2>
+        <button className="text-sm text-purple-600 font-semibold">
+          Watch all
+        </button>
+      </div>
+
+      <div className="flex gap-5 overflow-x-auto pb-2">
+        {stories.map((story) => (
+          <div key={story.name}
+            className="flex flex-col items-center gap-2 min-w-[65px] cursor-pointer">
+
+            <div className={`w-[66px] h-[66px] rounded-full p-[3px]
+              ${story.own
+                ? "bg-slate-700 light:bg-slate-200"
+                : "bg-gradient-to-tr from-purple-600 via-pink-500 to-orange-400"}`}>
+
+              <div className="bg-slate-900 light:bg-white rounded-full p-[3px] w-full h-full">
+                <img
+                  src={story.image}
+                  alt={story.name}
+                  onError={(e) => {
+                    e.currentTarget.src = DEFAULT_AVATAR;
+                  }}
+                  className="w-full h-full object-cover rounded-full"
+                />
+              </div>
+            </div>
+
+            <span className="text-xs text-slate-300 light:text-slate-600 truncate max-w-[70px]">
+              {story.name}
+            </span>
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+export default Stories
